@@ -6,6 +6,6 @@ int main(void) {
     do {
         i=i-1;
         cout<<i;
-    }while(i<2)
+    }while(i<2);
     return 0;
 }
