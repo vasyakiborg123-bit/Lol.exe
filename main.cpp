@@ -2,7 +2,7 @@
 using namespace std;
 
 int main(void) {
-   i=1; 
+   int i=1; 
     do {
         i=i-1;
         cout<<i;
